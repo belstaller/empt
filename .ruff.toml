@@ -1,0 +1,2 @@
+# Ruff config is defined in pyproject.toml — this file is a pointer.
+# Run: ruff check src/ tests/
